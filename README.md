@@ -7,7 +7,10 @@ A responsive, client-side directory for the 600 fictional Indian companies suppl
 Use Node.js 24 and pnpm 11.25.0. In PowerShell, from this directory
 
 ```powershell
-pnpm.cmd install --frozen-lockfile
+node --version
+# If pnpm is not installed
+npm.cmd install --global pnpm@11.25.0
+pnpm.cmd install --frozen-lockfile --store-dir .pnpm-store
 pnpm.cmd test
 pnpm.cmd run build
 pnpm.cmd run dev
